@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Student Management System</h1>
+            <p>Manage your student records easily</p>
+            <button id="logoutButton">Logout</button>
+        </header>
+
+        <div class="dashboard">
+            <div class="stat-card">
+                <h3>Total Students</h3>
+                <h1 id="totalStudents">0</h1>
+            </div>
+        </div>
+
+        <section class="form-section">
+            <h2 id="formTitle">Add New Student</h2>
+
+            <form id="studentForm">
+
+                <div class="form-group">
+                    <label>Student Name</label>
+                    <input type="text" id="studentName"
+                        placeholder="Enter student name"
+                        required minlength="2">
+                </div>
+
+                <div class="form-group">
+                    <label>Roll Number</label>
+                    <input type="text" id="rollNumber"
+                        placeholder="Enter roll number"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" id="email"
+                        placeholder="Enter email address"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label>Course</label>
+                    <input type="text" id="course"
+                        placeholder="Enter course"
+                        required>
+                </div>
+
+                <button type="submit" id="submitButton">
+                    Add Student
+                </button>
+
+                <button type="button" id="cancelButton"
+                    class="cancel-btn" hidden>
+                    Cancel Edit
+                </button>
+
+            </form>
+        </section>
+
+        <section class="table-section">
+
+            <div class="table-heading">
+                <h2>Student List</h2>
+
+                <input type="text" id="searchInput"
+                    placeholder="Search by name or roll number...">
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Roll Number</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Course</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="studentTable"></tbody>
+                </table>
+            </div>
+
+            <p id="emptyMessage">No students found.</p>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
